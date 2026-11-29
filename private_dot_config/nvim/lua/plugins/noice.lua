@@ -1,13 +1,4 @@
+-- Noice is a LazyVim core plugin (lazyvim/plugins/ui.lua); disable it here.
 return {
-  {
-    "folke/noice.nvim",
-    opts = {
-      routes = {
-        {
-          filter = { event = "msg_show", kind = { "shell_out", "shell_err" } },
-          view = "split",
-        },
-      },
-    },
-  },
+  { "folke/noice.nvim", enabled = false },
 }

@@ -13,14 +13,9 @@ return {
     end,
   },
   {
-    -- Generates the full highlight set for colors/ghostty-default.lua
-    "nvim-mini/mini.base16",
-    version = false,
-  },
-  {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "ghostty-default",
+      colorscheme = "catppuccin-mocha",
     },
   },
 }
