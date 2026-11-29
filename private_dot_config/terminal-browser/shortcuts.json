@@ -1,0 +1,13 @@
+{
+  "page.back": "ctrl+left",
+  "page.forward": "ctrl+right",
+  "tab.next": "ctrl+]",
+  "tab.previous": "ctrl+[",
+  "tab.new": "ctrl+t",
+  "tab.close": "ctrl+w",
+  "find": "ctrl+f",
+  "zoom.in": "ctrl+=",
+  "zoom.out": "ctrl+-",
+  "zoom.reset": "ctrl+0",
+  "ui.zoom.in": "ctrl+shift+="
+}
