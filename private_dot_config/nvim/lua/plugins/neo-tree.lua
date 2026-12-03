@@ -7,8 +7,5 @@ return {
         ["m"] = { "move", config = { show_path = "relative" } },
       },
     },
-    filesystem = {
-      follow_current_file = { enabled = false },
-    },
   },
 }
